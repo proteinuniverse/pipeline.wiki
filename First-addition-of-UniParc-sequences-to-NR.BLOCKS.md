@@ -2,7 +2,7 @@
 *20 Aug 2015 @ PNNL*
 
 
-1. working on accum1, downloaded unparc_active.fasta
+1. working on accum1, /mnt/users/mccorkle/UniParc, downloaded unparc_active.fasta
 
           wget 'ftp://ftp.uniprot.org/pub/databases/uniprot/current_release/uniparc/uniparc_active.fasta.gz'
 
@@ -14,12 +14,12 @@
 
 *9 sep 2015 to present @ BNL*
 
-2. working on celero, transferred uniparc_active.flex.fasta from accum1
+2. working on celero, /bigdata/PUP, transferred uniparc_active.flex.fasta from accum1
 
 3. count UniParc sequences: `numseqs uniparc_active.flex.fasta`
     = 91649762
 
-   (Script `numseqs` found here.)
+   (Script `numseqs` found [here](https://github.com/proteinuniverse/docs/blob/master/Scripts/numseqs).)
 
 4. compile uniq ids from NR.BLOCKS
 
@@ -42,3 +42,7 @@ rc.all.flex.md5.fa
 
         numseqs nruniparc.all.flex.md5.fa 
         84196742
+
+*...chunking steps to be documented...*
+
+(Script sequence_chunker found [here](https://github.com/proteinuniverse/docs/blob/master/Scripts/sequence_chunker))
