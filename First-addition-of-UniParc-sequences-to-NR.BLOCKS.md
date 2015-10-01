@@ -8,16 +8,18 @@
 
           fasta2flex -F uniparc_active.fasta >uniparc_active.flex.fasta 
 
-    (initially that was done in blocks, re-creating 30sep2015 to verify)
+    (initially that was done in blocks, am re-creating 30sep2015 to verify)
 
-    Script fasta2flex found [here](https://github.com/proteinuniverse/docs/blob/master/Scripts/fasta2flex)
+    (Script `fasta2flex` found [here](https://github.com/proteinuniverse/docs/blob/master/Scripts/fasta2flex))
 
 *9 sep 2015 to present @ BNL*
 
 2. working on celero, transferred uniparc_active.flex.fasta from accum1
 
-3. 'numseqs uniparc_active.flex.fasta'
-    91649762
+3. count UniParc sequences: `numseqs uniparc_active.flex.fasta`
+    = 91649762
+
+   (Script `numseqs` found here.)
 
 4. compile uniq ids from NR.BLOCKS
 
@@ -25,12 +27,14 @@
 
         sort mcc.full.blocks.list >mcc.full.blocks.list.sorted.uniq
 
-        uniq -d mcc.full.blocks.list.sorted.uniq   # no duplicates
+        uniq -d mcc.full.blocks.list.sorted.uniq   #  verify that there are no duplicates
 
 5. subtract sequences with these IDs from uniparc
 
-       ./extract_sequences_list -uv mcc.full.blocks.list.sorted.uniq < uniparc_active.flex.fasta > nrunipa
+        ./extract_sequences_list -uv mcc.full.blocks.list.sorted.uniq < uniparc_active.flex.fasta > nrunipa
 rc.all.flex.md5.fa
+
+  (Script `extract_sequences_list` found [here](https://github.com/proteinuniverse/pipeline/blob/master/scripts/extract_sequences_list.pl))
 
   result:
 
