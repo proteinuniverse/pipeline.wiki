@@ -32,7 +32,6 @@
 5. subtract sequences with these IDs from uniparc
 
         ./extract_sequences_list -uv mcc.full.blocks.list.sorted.uniq < uniparc_active.flex.fasta > nruniparc.all.flex.md5.fa
-rc.all.flex.md5.fa
 
   (Script `extract_sequences_list` found [here](https://github.com/proteinuniverse/pipeline/blob/master/scripts/extract_sequences_list.pl))
 
@@ -43,6 +42,6 @@ rc.all.flex.md5.fa
         numseqs nruniparc.all.flex.md5.fa 
         84196742
 
-*...chunking steps to be documented...*
+5.  *...chunking steps to be documented...*
 
 (Script sequence_chunker found [here](https://github.com/proteinuniverse/docs/blob/master/Scripts/sequence_chunker))
