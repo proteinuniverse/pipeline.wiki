@@ -31,7 +31,7 @@
 
 5. subtract sequences with these IDs from uniparc
 
-        ./extract_sequences_list -uv mcc.full.blocks.list.sorted.uniq < uniparc_active.flex.fasta > nrunipa
+        ./extract_sequences_list -uv mcc.full.blocks.list.sorted.uniq < uniparc_active.flex.fasta > nruniparc.all.flex.md5.fa
 rc.all.flex.md5.fa
 
   (Script `extract_sequences_list` found [here](https://github.com/proteinuniverse/pipeline/blob/master/scripts/extract_sequences_list.pl))
